@@ -1,0 +1,72 @@
+{
+  "// CẤU HÌNH TRADING BOT": "========================================",
+  
+  "symbol": "XAUUSD",
+  "magic_number": 123456,
+  
+  "// RISK MANAGEMENT": "========================================",
+  "risk_pct": 1.0,
+  "min_confidence": 6,
+  "max_positions": 3,
+  "max_daily_loss_pct": 5.0,
+  
+  "// LLM SETTINGS": "========================================",
+  "primary_provider": "anthropic",
+  "use_consensus": false,
+  
+  "api_keys": {
+    "anthropic": "sk-ant-api03-YOUR_KEY_HERE",
+    "openai": "sk-YOUR_KEY_HERE",
+    "google": "YOUR_GOOGLE_API_KEY_HERE"
+  },
+  
+  "// SCHEDULE SETTINGS": "========================================",
+  "trading_cycle_minutes": 15,
+  "monitor_positions_minutes": 5,
+  "daily_report_time": "00:00",
+  
+  "// TRADING HOURS (UTC)": "========================================",
+  "trading_hours": {
+    "enabled": true,
+    "start_hour": 0,
+    "end_hour": 23,
+    "exclude_weekends": true
+  },
+  
+  "// ADVANCED SETTINGS": "========================================",
+  "trailing_stop": {
+    "enabled": false,
+    "trigger_profit_pct": 1.0,
+    "trail_distance_pct": 0.5
+  },
+  
+  "partial_close": {
+    "enabled": false,
+    "close_pct": 50,
+    "at_profit_pct": 1.5
+  },
+  
+  "notifications": {
+    "telegram": {
+      "enabled": false,
+      "bot_token": "YOUR_BOT_TOKEN",
+      "chat_id": "YOUR_CHAT_ID"
+    },
+    "email": {
+      "enabled": false,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "from_email": "your_email@gmail.com",
+      "to_email": "your_email@gmail.com",
+      "password": "your_app_password"
+    }
+  },
+  
+  "// BACKTESTING": "========================================",
+  "backtest_mode": {
+    "enabled": false,
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31",
+    "initial_balance": 10000
+  }
+}

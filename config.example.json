@@ -1,0 +1,38 @@
+{
+  "_comment": "Template config file - Copy to config.json and fill in your real API keys",
+  
+  "symbol": "XAUUSDm",
+  "risk_pct": 1.0,
+  "min_confidence": 6,
+  "magic_number": 123456,
+  
+  "primary_provider": "google",
+  "use_consensus": true,
+  
+  "api_keys": {
+    "anthropic": "YOUR_ANTHROPIC_API_KEY_HERE",
+    "openai": "YOUR_OPENAI_API_KEY_HERE",
+    "google": "YOUR_GOOGLE_API_KEY_HERE",
+    "deepseek": "YOUR_OPENROUTER_API_KEY_HERE"
+  },
+  
+  "trading_hours": {
+    "enabled": false,
+    "start_hour": 0,
+    "end_hour": 24,
+    "timezone": "UTC"
+  },
+  
+  "risk_management": {
+    "max_daily_trades": 5,
+    "max_open_positions": 1,
+    "max_daily_loss_pct": 3.0,
+    "min_risk_reward_ratio": 1.5
+  },
+  
+  "notifications": {
+    "enabled": false,
+    "telegram_bot_token": "",
+    "telegram_chat_id": ""
+  }
+}

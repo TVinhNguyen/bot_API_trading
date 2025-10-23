@@ -1,0 +1,195 @@
+# ===================================
+# TRADING BOT .gitignore
+# ===================================
+
+# ============ SENSITIVE DATA ============
+# API Keys và Credentials - QUAN TRỌNG!
+config.json
+*.env
+.env
+.env.*
+secrets.json
+api_keys.txt
+
+# MT5 Account Info
+account_*.json
+
+# ============ LOG FILES ============
+# Log files
+*.log
+logs/
+*.log.*
+trading_bot.log
+scheduler.log
+error.log
+
+# ============ DATA FILES ============
+# Market data (tự động tạo lại)
+market_summary.json
+scalping_market_data.json
+
+# Recommendations (tự động tạo lại)
+trading_recommendation.json
+scalping_recommendation.json
+*_recommendation.json
+
+# Trade history (có thể muốn backup trước khi ignore)
+trade_history.json
+trade_*.json
+
+# Test data
+test_*.json
+
+# ============ PYTHON ============
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# ============ IDEs ============
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Spyder
+.spyderproject
+.spyproject
+
+# ============ OPERATING SYSTEM ============
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ============ BACKUP FILES ============
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*~
+*.swp
+*.swo
+
+# ============ TEMP FILES ============
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+.temp/
+
+# ============ DATABASE ============
+# SQLite databases (nếu có)
+*.db
+*.sqlite
+*.sqlite3
+
+# ============ SPECIFIC TO THIS PROJECT ============
+# MT5 cache files
+*.dat
+*.hst
+
+# Screenshots hoặc charts export
+screenshots/
+charts/
+*.png
+*.jpg
+*.jpeg
+!logo.png  # Giữ lại logo nếu có
+
+# Performance reports
+reports/
+performance/
+
+# Backtest data
+backtest/
+backtest_*.csv
+
+# ============ KEEP THESE ============
+# Important: KHÔNG ignore những file này
+!requirements.txt
+!README.md
+!.gitignore
+!config.example.json  # Template config (không có API keys thật)
+!SCHEDULER_GUIDE.md
+!*.py
+!*.bat
+!*.ps1
+!*.vbs
+!*.md
